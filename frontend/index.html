@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днем Рождения, [Имя]! 🎂</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Контейнер для лепестков (генерируются через JS) -->
+    <div id="petals-container"></div>
+    
+    <!-- Главный экран -->
+    <section id="hero" class="section">
+        <div class="hero-content">
+            <h1 class="retro-title">С Днем Рождения, <span class="highlight">Машуля</span>!</h1>
+            <p class="subtitle">Сегодня тебе исполняется 18 лет, и этот сайт — история нас</p>
+            <div class="scroll-hint">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Фоновая музыка -->
+    <audio id="background-music" autoplay loop>
+        <source src="audio/bgmusic.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио элемент.
+    </audio>
+
+    <!-- Кнопка управления музыкой -->
+    <button id="music-toggle" class="music-btn" title="Включить/выключить музыку">
+        <i class="fas fa-volume-up"></i>
+    </button>
+    
+    <!-- Альбом воспоминаний -->
+    <section id="album" class="section">
+        <div class="container">
+            <h2 class="section-title">Наша история</h2>
+            <div class="timeline">
+                <!-- Таймлайн будет заполняться через JS -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- Интерактивная часть -->
+    <section id="interactive" class="section">
+        <div class="container">
+            <h2 class="section-title">Наш маленький квест</h2>
+            
+            <!-- Вкладки для разных активностей -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="puzzle">Пазл</button>
+                <button class="tab-btn" data-tab="quiz">Тест о нас</button>
+            </div>
+            
+            <!-- Контейнер для пазла -->
+            <div id="puzzle-tab" class="tab-content active">
+                <div class="puzzle-container">
+                    <div class="puzzle-image-container">
+                        <img src="image/puzzle_1x1.jpg" alt="Наше фото" id="puzzle-source" style="display: none;">
+                        <div class="puzzle-grid" id="puzzle-grid">
+                            <!-- Пазл будет генерироваться через JS -->
+                        </div>
+                    </div>
+                    <div class="puzzle-controls">
+                        <button id="shuffle-btn" class="btn"><i class="fas fa-random"></i> Перемешать</button>
+                        <button id="hint-btn" class="btn"><i class="fas fa-lightbulb"></i> Подсказка</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Контейнер для теста -->
+            <div id="quiz-tab" class="tab-content">
+                <div class="quiz-container">
+                    <div id="quiz-questions">
+                        <!-- Вопросы будут генерироваться через JS -->
+                    </div>
+                    <div class="quiz-controls">
+                        <button id="submit-quiz" class="btn">Проверить ответы</button>
+                        <div id="quiz-result" style="display: none;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Финальное поздравление -->
+    <section id="finale" class="section">
+        <div class="container">
+            <div class="finale-content">
+                <h2 class="retro-title">Мое любимое <span class="highlight">солнышко</span></h2>
+                <div class="message-box">
+                    <p>Дорогая Машуля,</p>
+                    <p>Вот тебе уже и 18 лет.. Ты даже не представляешь, насколько я счастлив, что я могу разделить с тобой этот момент в твоей жизни, пусть даже и не находясь рядом. Ты являешься самым ценным и любимым для меня человеком, который помог мне найти себя.. Я безумно благодарен тебе абсолютно за всё, что ты для меня сделала, делаешь и будешь делать в будущем.. Я, в свою очередь, в долгу не останусь, ахавах.</p>
+                    <p>Искренне надеюсь, что ты читаешь этот текст с улыбкой на лице, ведь именно ради неё я и живу. Пишу и доделываю я этот подарочек совсем незадолго до твоего дня рождения. До него осталось буквально полчаса. Очень надеюсь, что ты вернёшься домой после поздравления девочек с прекрасным настроением и будешь читать то, что я сейчас пишу.</p>
+                    <p>Спасибо тебе большое, котеночёк, ты самая самая лучшая и прекрасная девочка.</p>
+                    <p>Люблю тебя больше всех на свете!!!</p>
+                    <p class="signature">Твой Писюлик</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
